@@ -1,3 +1,3 @@
-Kingdom Master V3.1
-Décompresser le ZIP. Déposer les cinq fichiers web à la racine du dépôt kingdom-master (README facultatif). Settings > Pages > Deploy from a branch > main > / (root) > Save. Ouvrir le lien HTTPS fourni dans Safari, puis Partager > Sur l’écran d’accueil. Le premier lancement nécessite Internet.
-120 solutions contrôlées (connexions, tailles, ressources, cases imposées). Unicité des variantes non revérifiée indépendamment. Difficulté et temps à calibrer.
+Kingdom Master V3.2
+120 niveaux, 5 initiations. Grilles vérifiées par énumération des territoires et couverture exacte. Difficulté estimée par le solveur, à calibrer en jeu. Les anciens résultats sont conservés dans le stockage V3.1; seuls les niveaux identiques sont transférés.
+GitHub Pages : importer les six fichiers à la racine, main / root.
